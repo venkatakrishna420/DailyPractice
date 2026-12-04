@@ -20,3 +20,20 @@ function TextInput() {
     );
 }
 // In this example, when the button is clicked, the `focusInput` function is called, which uses the `inputRef` to access the input element and call its `focus` method. This demonstrates how `useRef` can be used to interact with DOM elements directly in a functional component.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// pagination and the infinite scroll and debouncing and thoetlling and TODO important and coustom hooks and the pollyfills.
