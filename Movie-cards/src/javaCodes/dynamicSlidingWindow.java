@@ -11,6 +11,7 @@ public class dynamicSlidingWindow {
          Set<Character> window = new HashSet<>();
          int left = 0;
          int maxLength = 0;
+         
 
           for(int i = 0; i < s.length(); i++) {
             char currentChar = s.charAt(i);

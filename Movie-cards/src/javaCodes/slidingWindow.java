@@ -13,6 +13,7 @@ public class slidingWindow {
         slidingWindow obj = new slidingWindow();
 
         System.out.println(obj.findTheAnagrams(s, p));
+        sc.close();
     }
 
     public List<Integer> findTheAnagrams(String s, String p) {
